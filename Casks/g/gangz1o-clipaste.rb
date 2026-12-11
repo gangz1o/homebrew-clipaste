@@ -1,6 +1,6 @@
 cask "gangz1o-clipaste" do
-  version "2.2.29"
-  sha256 "724861e673c6decf5f732429da22c56f72de441d87e1d6b70611b4a58470f9b7"
+  version "2.2.30"
+  sha256 "443182519321c6f42db3363730b5f2030363a44641932f8294a9f9104e223a84"
 
   url "https://github.com/gangz1o/Clipaste/releases/download/v#{version}/Clipaste-v#{version}.dmg"
   name "Clipaste"
